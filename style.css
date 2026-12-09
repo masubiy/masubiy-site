@@ -1,0 +1,79 @@
+/*
+VOICE: calm, personal, minimal — a student's notebook made public.
+IDEA: a single clean page with a small Uzbek-tile star as the signature mark.
+PICTURE: the eight-point star (girih) beside the name.
+COLOUR and TYPE: white / deep ink, one lapis-blue accent; Newsreader headings + Inter body.
+LAYOUT: one narrow column, generous spacing, same on every page.
+*/
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0f1115);
+  --ink:light-dark(#16181d,#e9eaee);
+  --muted:light-dark(#5d626d,#9aa0ab);
+  --line:light-dark(#e6e7ea,#23262d);
+  --accent:light-dark(#1f4fd1,#7ea2ff);
+  --card:light-dark(#f6f7f9,#161920);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:680px;margin:0 auto;padding:0 max(5vw,20px)}
+
+/* Top navigation */
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:22px 0;border-bottom:1px solid var(--line)}
+.nav .home{font-family:"Newsreader",Georgia,serif;font-size:20px;font-weight:600;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover,.nav ul a[aria-current]{color:var(--ink)}
+
+/* Headings */
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6vw,48px);letter-spacing:-.01em}
+h2{font-size:24px;margin:56px 0 16px}
+h3{font-size:19px}
+.muted{color:var(--muted)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding:64px 0 8px}
+.hero p{font-size:18px;margin:14px 0 0;max-width:34em}
+.mark{width:120px;height:120px;color:var(--accent)}
+@media(max-width:600px){.hero{grid-template-columns:1fr;padding-top:40px}.mark{width:84px;height:84px;order:-1}}
+
+/* Link buttons */
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:28px}
+.links a{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .15s,transform .15s}
+.links a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.links span{color:var(--muted);font-size:14px}
+
+/* Lists of articles / projects */
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list li:first-child{border-top:1px solid var(--line)}
+.list a{text-decoration:none;font-weight:500}
+.list time{color:var(--muted);font-size:14px;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border-radius:12px;padding:20px}
+.card p{margin:8px 0 0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:13px;color:var(--accent);margin-bottom:6px}
+.more{display:inline-block;margin-top:16px;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* Article page */
+.article{padding:56px 0 24px}
+.article header{margin-bottom:32px}
+.article header p{margin:10px 0 0}
+.article p,.article li{font-size:17.5px;line-height:1.75}
+.article h2{font-size:24px;margin:40px 0 8px}
+.article blockquote{margin:24px 0;padding-left:18px;border-left:2px solid var(--accent);color:var(--muted);font-style:italic}
+.article img{max-width:100%;border-radius:10px}
+
+/* Footer */
+footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}

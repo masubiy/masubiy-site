@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma'subiy</title>
+<meta name="claude:search" content="A minimal personal website: a short introduction, a grid of social and contact links, a list of recent articles and a few portfolio projects. Clean white page with a blue eight-point star mark and serif headings, like a link-in-bio page combined with a small personal blog.">
+<meta name="description" content="Ma'subiy — psychology student at ELTE, Budapest. Articles, projects and links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a class="home" href="./">Ma'subiy</a>
+    <ul>
+      <li><a href="./" aria-current="page">Home</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Hi, I'm Ma'subiy.</h1>
+      <p class="muted">Psychology student at ELTE in Budapest. I write about the mind, people and the things I'm learning along the way.</p>
+    </div>
+    <!-- Eight-point star: two squares, one rotated 45° -->
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <rect x="22" y="22" width="56" height="56"/>
+        <rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/>
+        <circle cx="50" cy="50" r="13"/>
+      </g>
+      <circle cx="50" cy="50" r="4" fill="currentColor"/>
+    </svg>
+  </section>
+
+  <!-- LINKS: replace each # with your real link -->
+  <div class="links" id="contact">
+    <a href="#">YouTube <span>↗</span></a>
+    <a href="#">Instagram <span>↗</span></a>
+    <a href="#">Telegram <span>↗</span></a>
+    <a href="#">LinkedIn <span>↗</span></a>
+    <a href="mailto:hello@masubiy.uz">Email <span>hello@masubiy.uz</span></a>
+  </div>
+
+  <h2>Recent articles</h2>
+  <ul class="list">
+    <li><a href="first-article.html">Why I chose psychology</a><time datetime="2026-12-09">Dec 2026</time></li>
+  </ul>
+  <a class="more" href="articles.html">All articles →</a>
+
+  <h2 id="projects">Projects</h2>
+  <p class="note">Sample entries — replace with your own work.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">University</span>
+      <h3>Course presentation</h3>
+      <p>A short description of a university project and what you did in it.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Video</span>
+      <h3>YouTube channel</h3>
+      <p>Videos about student life, learning and ideas I find interesting.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Writing</span>
+      <h3>Articles</h3>
+      <p>Essays and notes on psychology and the things I'm learning.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Ma'subiy</span>
+    <span>masubiy.uz</span>
+  </footer>
+
+</div>
+</body>
+</html>
